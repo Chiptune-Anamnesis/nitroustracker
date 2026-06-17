@@ -1,6 +1,7 @@
 [submodule "dsmi"]
 	path = dsmi
-	url = https://github.com/asiekierka/dsmi
+	url = https://github.com/Chiptune-Anamnesis/dsmi
+	branch = mds-libdsmi-backend
 [submodule "libntxm"]
 	path = libntxm
 	url = https://github.com/asiekierka/libntxm
